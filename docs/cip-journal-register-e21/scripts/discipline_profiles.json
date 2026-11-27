@@ -1,0 +1,1949 @@
+{
+ "_note": "Discovery profiles, CJ7 2026-10-31. Keywords are matched on accent-folded, lower-cased titles and alternate titles. OpenAlex subfield ids are ASJC-based and verified via the OpenAlex API (names: 1202 History, 1204 Archeology, 1208 Literature and Literary Theory, 3302 Archeology, 3305 Geography Planning and Development, 3312 Sociology and Political Science, 3314 Anthropology, 3316 Cultural Studies). Wikidata root QIDs are resolved and their labels saved at run time for audit; wd_root_labels are resolved by exact English label. dc_paths: Digital Commons Three-Tiered Taxonomy of Academic Disciplines (the project classification axis, as used in CJ6-DISCIPLINE-AVAILABILITY); a path matches itself and its children; \"*: Literature\" means any path whose last segment ends with \"Literature\" (e.g. Spanish and Portuguese Language and Literature: Spanish Literature). OpenAlex subfields and Wikidata subjects are crosswalked to these paths, never the other way round. DC 2026-06 PDF: https://static.helpjuice.com/helpjuice_production/uploads/upload/image/15882/6567884/Disciplines_taxonomy_2026-06.pdf exclude: regex that vetoes a keyword match (e.g. natural history for History). review_keywords: a match sends the journal to scope review, never admits it. union_share_min (latin_american_studies): keyword titles are admitted only if at least this share of works fall in the union humanities/social-science subfields; otherwise scope review. FULL MAP 2026-10-31: profiles generated for every DC level-2 discipline of Arts and Humanities and Social and Behavioral Sciences (CJ6 430-path taxonomy) plus Education and Law (level 1, pending the DC PDF). Generated profiles: wd_closure false (only the named Wikidata subjects, no subclass expansion); area profiles (region/language studies) have no OpenAlex subfield and admit keyword titles only when >= union_share_min of works fall in the union humanities/social-science subfields. \"Other ...\" DC nodes have no profile.",
+ "disciplines": {
+  "anthropology": {
+   "label_es": "Antropología",
+   "openalex_subfields": [
+    "3314"
+   ],
+   "wd_roots": [
+    "Q23404",
+    "Q132151"
+   ],
+   "wd_root_labels": [],
+   "keywords": "anthropolog|antropolog|antropoloj|ethnolog|etnolog|ethnograph|etnograf|ethnogr|folklor|folkloristic|volkskund|volkerkund|ethnomusic",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Anthropology"
+   ],
+   "dc_exclude": [
+    "Social and Behavioral Sciences: Anthropology: Archaeological Anthropology"
+   ],
+   "exclude": "",
+   "review_keywords": "indigen",
+   "wd_closure": true,
+   "generated": false
+  },
+  "archaeology": {
+   "label_es": "Arqueología",
+   "openalex_subfields": [
+    "1204",
+    "3302"
+   ],
+   "wd_roots": [
+    "Q23498"
+   ],
+   "wd_root_labels": [],
+   "keywords": "archaeolog|archeolog|arqueolog|archaolog|archeolog|arheolog|arkheolog|prehistor|prehistoir|praehistor|vorgeschicht|fruhgeschicht|antiquit|epigraph|epigraf|numismat|paleoanthrop|bioarchaeolog|bioarqueolog",
+   "dc_paths": [
+    "Arts and Humanities: History of Art, Architecture, and Archaeology",
+    "Social and Behavioral Sciences: Anthropology: Archaeological Anthropology",
+    "Arts and Humanities: Classics: Classical Archaeology and Art History"
+   ],
+   "dc_exclude": [
+    "Arts and Humanities: History of Art, Architecture, and Archaeology: Contemporary Art",
+    "Arts and Humanities: History of Art, Architecture, and Archaeology: Modern Art and Architecture"
+   ],
+   "exclude": "",
+   "review_keywords": "",
+   "wd_closure": true,
+   "generated": false
+  },
+  "history": {
+   "label_es": "Historia",
+   "openalex_subfields": [
+    "1202"
+   ],
+   "wd_roots": [
+    "Q309"
+   ],
+   "wd_root_labels": [
+    "historiography"
+   ],
+   "keywords": "histor|geschicht|istori|historiograf|historiograph|tarih|histoire|storia|storic",
+   "dc_paths": [
+    "Arts and Humanities: History",
+    "Social and Behavioral Sciences: Economics: Economic History"
+   ],
+   "dc_exclude": [],
+   "exclude": "natural history|historia natural|histoire naturelle|naturgeschicht|historia naturalis|storia naturale",
+   "review_keywords": "",
+   "wd_closure": true,
+   "generated": false
+  },
+  "geography": {
+   "label_es": "Geografía",
+   "openalex_subfields": [
+    "3305"
+   ],
+   "wd_roots": [
+    "Q1071"
+   ],
+   "wd_root_labels": [
+    "human geography"
+   ],
+   "keywords": "geograf|geograph|geogr\\b|cartograf|cartograph|kartograph|erdkund",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Geography"
+   ],
+   "dc_exclude": [
+    "Social and Behavioral Sciences: Geography: Remote Sensing"
+   ],
+   "exclude": "",
+   "review_keywords": "",
+   "wd_closure": true,
+   "generated": false
+  },
+  "literature": {
+   "label_es": "Literatura",
+   "openalex_subfields": [
+    "1208"
+   ],
+   "wd_roots": [
+    "Q8242"
+   ],
+   "wd_root_labels": [
+    "literary studies",
+    "literary criticism",
+    "philology"
+   ],
+   "keywords": "literat|literar|letras|lettres|poetic|poesia|poetry|poesie|philolog|filolog|critica literaria|teoria literaria|narrativ|litterat|letteratur",
+   "dc_paths": [
+    "*: Literature",
+    "Arts and Humanities: American Studies: American Literature",
+    "Arts and Humanities: Comparative Literature",
+    "Arts and Humanities: Modern Literature"
+   ],
+   "dc_exclude": [],
+   "exclude": "",
+   "review_keywords": "",
+   "wd_closure": true,
+   "generated": false
+  },
+  "sociology": {
+   "label_es": "Sociología",
+   "openalex_subfields": [
+    "3312"
+   ],
+   "wd_roots": [
+    "Q21201"
+   ],
+   "wd_root_labels": [],
+   "keywords": "sociolog|socjolog|sosyoloj|soziolog|sotsiolog|sociolox",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Sociology"
+   ],
+   "dc_exclude": [],
+   "exclude": "",
+   "review_keywords": "ciencias sociales|ciencias sociais|sciences sociales|social sciences|sozialwissenschaft|scienze sociali|sosyal bilim",
+   "wd_closure": true,
+   "generated": false
+  },
+  "latin_american_studies": {
+   "label_es": "Estudios Latinoamericanos",
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Latin American studies"
+   ],
+   "keywords": "latinoameric|latin americ|latino americ|iberoameric|ibero-americ|hispanoameric|america latina|americas latinas|amerique latine|lateinamerik|america latin|caribe|caribbean|caraibe|karib|\\bandin[oa]s?\\b|\\bandean\\b|\\bandes\\b|mesoameric|amazon|chicano|chicana|luso-brasil|estudios americanos|ibero-amerikan|iberoamerikan",
+   "dc_paths": [
+    "Social and Behavioral Sciences: International and Area Studies: Latin American Studies",
+    "Arts and Humanities: History: Latin American History",
+    "Arts and Humanities: Spanish and Portuguese Language and Literature: Latin American Literature",
+    "Arts and Humanities: Race, Ethnicity and Post-Colonial Studies: Latina/o Studies",
+    "Arts and Humanities: Latin American Languages and Societies"
+   ],
+   "dc_exclude": [],
+   "exclude": "",
+   "review_keywords": "",
+   "union_share_min": 0.25,
+   "wd_closure": true,
+   "generated": false
+  },
+  "african_languages_and_societies": {
+   "label_es": "Lenguas y sociedades africanas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "African studies"
+   ],
+   "wd_closure": false,
+   "keywords": "afric|afrique|afrika",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: African Languages and Societies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "africana_studies": {
+   "label_es": "Estudios africanos y afrodiaspóricos",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3316"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Africana studies"
+   ],
+   "wd_closure": false,
+   "keywords": "africana|afro-?americ|afrodescend|afro-?latin|black studies|diaspora afric",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Africana Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "american_studies": {
+   "label_es": "Estudios estadounidenses",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3316"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "American studies"
+   ],
+   "wd_closure": false,
+   "keywords": "american studies|estudios norteamericanos|amerikastudien|americanist",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: American Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "appalachian_studies": {
+   "label_es": "Estudios apalaches",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3316"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Appalachian studies"
+   ],
+   "wd_closure": false,
+   "keywords": "appalach",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Appalachian Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "arabic_language_and_literature": {
+   "label_es": "Lengua y literatura árabes",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1208",
+    "1203"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Arabic literature"
+   ],
+   "wd_closure": false,
+   "keywords": "\\barab|arabe|arabic|arabist",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Arabic Language and Literature"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "arabic_studies": {
+   "label_es": "Estudios árabes",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Arabic studies"
+   ],
+   "wd_closure": false,
+   "keywords": "\\barab|arabe|arabic|arabist",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Arabic Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "art_practice": {
+   "label_es": "Práctica artística",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1213"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "visual arts"
+   ],
+   "wd_closure": false,
+   "keywords": "\\bartes?\\b|\\barts?\\b|kunst|bellas artes|beaux-arts|pintura|painting|escultura|sculpt",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Art Practice"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "art_and_design": {
+   "label_es": "Arte y diseño",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1213"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "design"
+   ],
+   "wd_closure": false,
+   "keywords": "design|diseno|\\bartes?\\b|\\barts?\\b|kunst",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Art and Design"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "audio_arts_and_acoustics": {
+   "label_es": "Artes sonoras y acústica",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1210"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "sound art"
+   ],
+   "wd_closure": false,
+   "keywords": "audio|acoustic|acustic|sonido|sound art|sonor",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Audio Arts and Acoustics"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "australian_studies": {
+   "label_es": "Estudios australianos",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Australian studies"
+   ],
+   "wd_closure": false,
+   "keywords": "australia",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Australian Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "basque_studies": {
+   "label_es": "Estudios vascos",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Basque studies"
+   ],
+   "wd_closure": false,
+   "keywords": "basque|vasco|euskal|euskera|vasconia",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Basque Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "celtic_studies": {
+   "label_es": "Estudios celtas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Celtic studies"
+   ],
+   "wd_closure": false,
+   "keywords": "celtic|celta|gaelic|gaelach",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Celtic Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "classics": {
+   "label_es": "Estudios clásicos",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1205"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "classics",
+    "classical philology"
+   ],
+   "wd_closure": false,
+   "keywords": "classic|clasic|klassisch|graec|greek|griego|\\blatin\\b|philologus|antiguedad clasica|altertum",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Classics"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "comparative_literature": {
+   "label_es": "Literatura comparada",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1208"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "comparative literature"
+   ],
+   "wd_closure": false,
+   "keywords": "comparative literature|literatura comparada|litterature comparee|vergleichende literatur|comparatist",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Comparative Literature"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "creative_writing": {
+   "label_es": "Escritura creativa",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1208"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "creative writing"
+   ],
+   "wd_closure": false,
+   "keywords": "creative writing|escritura creativa|ecriture creative",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Creative Writing"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "digital_humanities": {
+   "label_es": "Humanidades digitales",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1203",
+    "1208",
+    "1202"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "digital humanities"
+   ],
+   "wd_closure": false,
+   "keywords": "digital humanities|humanidades digitales|humanites numeriques|digital scholarship|informatica humanistica",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Digital Humanities"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "dutch_studies": {
+   "label_es": "Estudios neerlandeses",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Dutch studies"
+   ],
+   "wd_closure": false,
+   "keywords": "dutch|neerland|nederland|flemish|flamenc",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Dutch Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "east_asian_languages_and_societies": {
+   "label_es": "Lenguas y sociedades de Asia oriental",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "East Asian studies",
+    "sinology",
+    "Japanese studies",
+    "Korean studies"
+   ],
+   "wd_closure": false,
+   "keywords": "east asia|asia oriental|china|chinese|sinolog|japan|japanese|japonolog|korea|corea|taiwan|mongol|tibet",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: East Asian Languages and Societies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "english_language_and_literature": {
+   "label_es": "Lengua y literatura inglesas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1208",
+    "1203"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "English studies"
+   ],
+   "wd_closure": false,
+   "keywords": "english|anglist|inglesa|ingles\\b|anglophone",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: English Language and Literature"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "european_languages_and_societies": {
+   "label_es": "Lenguas y sociedades europeas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "European studies"
+   ],
+   "wd_closure": false,
+   "keywords": "europe|europa|europea|europaisch",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: European Languages and Societies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "feminist_gender_and_sexuality_studies": {
+   "label_es": "Estudios feministas, de género y sexualidad",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3318"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "gender studies",
+    "women's studies"
+   ],
+   "wd_closure": false,
+   "keywords": "gender|genero|feminis|women|mujer|femme|frauen|sexualit|queer|lgbt|masculinid",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Feminist, Gender, and Sexuality Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "film_and_media_studies": {
+   "label_es": "Cine y estudios de medios",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1213",
+    "3315"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "film studies"
+   ],
+   "wd_closure": false,
+   "keywords": "\\bfilm|cine|cinema|kino|audiovisual|media studies",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Film and Media Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "fine_arts": {
+   "label_es": "Bellas artes",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1213"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "fine art"
+   ],
+   "wd_closure": false,
+   "keywords": "fine arts|bellas artes|beaux-arts|\\bartes?\\b|\\barts?\\b|kunst",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Fine Arts"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "french_and_francophone_language_and_literature": {
+   "label_es": "Lengua y literatura francesas y francófonas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1208",
+    "1203"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "French studies"
+   ],
+   "wd_closure": false,
+   "keywords": "french|frances|francais|francophon|romanist",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: French and Francophone Language and Literature"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "german_language_and_literature": {
+   "label_es": "Lengua y literatura alemanas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1208",
+    "1203"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "German studies"
+   ],
+   "wd_closure": false,
+   "keywords": "german|aleman|deutsch|germanist",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: German Language and Literature"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "history_of_art_architecture_and_archaeology": {
+   "label_es": "Historia del arte y de la arquitectura",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1213"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "art history",
+    "history of architecture"
+   ],
+   "wd_closure": false,
+   "keywords": "art history|historia del arte|kunstgeschicht|histoire de l.art|storia dell.arte|architect|arquitect|architektur",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: History of Art, Architecture, and Archaeology"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "italian_language_and_literature": {
+   "label_es": "Lengua y literatura italianas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1208",
+    "1203"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Italian studies"
+   ],
+   "wd_closure": false,
+   "keywords": "italian|italiano|italianist|italien",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Italian Language and Literature"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "jewish_studies": {
+   "label_es": "Estudios judíos",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1212"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Jewish studies"
+   ],
+   "wd_closure": false,
+   "keywords": "jewish|judaic|judaism|judais|hebrew|hebreo|hebra|judio|sefard|yiddish",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Jewish Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "language_interpretation_and_translation": {
+   "label_es": "Interpretación y traducción",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1203",
+    "3310"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "translation studies"
+   ],
+   "wd_closure": false,
+   "keywords": "translat|traducc|traduct|traduz|ubersetz|interpretac|interpreting",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Language Interpretation and Translation"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "medieval_studies": {
+   "label_es": "Estudios medievales",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1202"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "medieval studies"
+   ],
+   "wd_closure": false,
+   "keywords": "mediev|mittelalter|moyen age|edad media|medioevo",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Medieval Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "modern_languages": {
+   "label_es": "Lenguas modernas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1203"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "modern languages"
+   ],
+   "wd_closure": false,
+   "keywords": "modern languages|lenguas modernas|langues vivantes|neuphilolog|lenguas extranjeras|foreign language",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Modern Languages"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "museum_studies": {
+   "label_es": "Museología",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1209"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "museology"
+   ],
+   "wd_closure": false,
+   "keywords": "museum|museo|musee|museolog|museal",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Museum Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "music": {
+   "label_es": "Música",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1210"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "music",
+    "musicology"
+   ],
+   "wd_closure": false,
+   "keywords": "music|musica|musique|musik|musicolog",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Music"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "near_eastern_languages_and_societies": {
+   "label_es": "Lenguas y sociedades del Cercano Oriente",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Near Eastern studies",
+    "Middle Eastern studies"
+   ],
+   "wd_closure": false,
+   "keywords": "near east|middle east|oriente medio|oriente proximo|ottoman|otoman|persian|persa|iran|semitic|semitico|assyriolog|egyptolog|orientalist",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Near Eastern Languages and Societies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "pacific_islands_languages_and_societies": {
+   "label_es": "Lenguas y sociedades del Pacífico",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Pacific studies"
+   ],
+   "wd_closure": false,
+   "keywords": "pacific|pacifico|oceania|polynes|melanes|micrones",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Pacific Islands Languages and Societies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "philosophy": {
+   "label_es": "Filosofía",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1211"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "philosophy"
+   ],
+   "wd_closure": false,
+   "keywords": "philosoph|filosof|philosophie",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Philosophy"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "photography": {
+   "label_es": "Fotografía",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1213"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "photography"
+   ],
+   "wd_closure": false,
+   "keywords": "photograph|fotograf|photographie",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Photography"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "race_ethnicity_and_post_colonial_studies": {
+   "label_es": "Estudios de raza, etnicidad y poscoloniales",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3316"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "ethnic studies",
+    "postcolonialism"
+   ],
+   "wd_closure": false,
+   "keywords": "ethnic|etnic|\\brace\\b|racial|racism|racis|postcolonial|poscolonial|post-colonial|decolonial|indigenous|indigena",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Race, Ethnicity and Post-Colonial Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "radio": {
+   "label_es": "Radio",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3315"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "radio"
+   ],
+   "wd_closure": false,
+   "keywords": "\\bradio",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Radio"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "reading_and_language": {
+   "label_es": "Lectura y lenguaje",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3304",
+    "3310"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "reading"
+   ],
+   "wd_closure": false,
+   "keywords": "\\breading|lectura|literacy|alfabetiz|lecture\\b",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Reading and Language"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "religion": {
+   "label_es": "Religión",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1212"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "religious studies",
+    "theology"
+   ],
+   "wd_closure": false,
+   "keywords": "relig|theolog|teolog|church|iglesia|eglise|kirche|bible|biblic|mission|islam|buddh|catholic|catolic|evangel|ecclesia",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Religion"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "renaissance_studies": {
+   "label_es": "Estudios renacentistas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1202",
+    "1208"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Renaissance studies"
+   ],
+   "wd_closure": false,
+   "keywords": "renaissance|renacimiento|rinascimento|early modern",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Renaissance Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "rhetoric_and_composition": {
+   "label_es": "Retórica y composición",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1203"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "rhetoric"
+   ],
+   "wd_closure": false,
+   "keywords": "rhetoric|retoric|rhetorik|composition studies",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Rhetoric and Composition"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "scandinavian_studies": {
+   "label_es": "Estudios escandinavos",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Scandinavian studies"
+   ],
+   "wd_closure": false,
+   "keywords": "scandinav|escandinav|nordic|nordisk|skandinav|norden",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Scandinavian Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "sign_languages": {
+   "label_es": "Lenguas de señas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3310"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "sign language"
+   ],
+   "wd_closure": false,
+   "keywords": "sign language|lengua de senas|langue des signes|lengua de signos|deaf",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Sign Languages"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "slavic_languages_and_societies": {
+   "label_es": "Lenguas y sociedades eslavas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Slavic studies"
+   ],
+   "wd_closure": false,
+   "keywords": "slav|eslav|russia|rusia|russe|russk|polish|polon|czech|chec|serb|croat|bulgar|ukrain|baltic|baltico|soviet|sovietic",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Slavic Languages and Societies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "south_and_southeast_asian_languages_and_societies": {
+   "label_es": "Lenguas y sociedades del sur y sudeste asiático",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "South Asian studies",
+    "Southeast Asian studies",
+    "Indology"
+   ],
+   "wd_closure": false,
+   "keywords": "south asia|southeast asia|sudeste asiatico|india\\b|indian|indolog|indonesia|philippin|filipin|thai|vietnam|malay|sanskrit|hindi|bengal|nepal|burma|myanmar|cambod|sri lanka",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: South and Southeast Asian Languages and Societies"
+   ],
+   "dc_exclude": [],
+   "generated": true,
+   "union_share_min": 0.25,
+   "area_profile": true
+  },
+  "spanish_and_portuguese_language_and_literature": {
+   "label_es": "Lengua y literatura españolas y portuguesas",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1208",
+    "1203"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "Hispanic studies",
+    "Portuguese studies"
+   ],
+   "wd_closure": false,
+   "keywords": "hispan|espanol|spanish|castellan|portugues|lusitan|lusofon|filologia hispanica|iberic|galleg",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Spanish and Portuguese Language and Literature"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "technical_and_professional_writing": {
+   "label_es": "Redacción técnica y profesional",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1203"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "technical writing"
+   ],
+   "wd_closure": false,
+   "keywords": "technical writing|technical communication|professional writing|redaccion tecnica",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Technical and Professional Writing"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "television": {
+   "label_es": "Televisión",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3315",
+    "1213"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "television studies"
+   ],
+   "wd_closure": false,
+   "keywords": "televis|\\btv\\b",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Television"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "theatre_and_performance_studies": {
+   "label_es": "Teatro y estudios de performance",
+   "dc_branch": "Arts and Humanities",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1213"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "theatre studies",
+    "performance studies",
+    "dance studies"
+   ],
+   "wd_closure": false,
+   "keywords": "theat|teatr|theatre|teatro|drama|danza|dance|performance|escenic|tanz",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Arts and Humanities: Theatre and Performance Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "agricultural_and_resource_economics": {
+   "label_es": "Economía agrícola y de recursos",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "2002"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "agricultural economics"
+   ],
+   "wd_closure": false,
+   "keywords": "agricultural econom|economia agraria|economia agricola|rural econom|resource econom|agrarian",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Agricultural and Resource Economics"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "animal_studies": {
+   "label_es": "Estudios animales",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3316"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "animal studies"
+   ],
+   "wd_closure": false,
+   "keywords": "animal studies|human-animal|anthrozo|animales y sociedad",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Animal Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "cognitive_science": {
+   "label_es": "Ciencia cognitiva",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3205"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "cognitive science"
+   ],
+   "wd_closure": false,
+   "keywords": "cogniti",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Cognitive Science"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "communication": {
+   "label_es": "Comunicación",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3315"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "communication studies",
+    "journalism studies"
+   ],
+   "wd_closure": false,
+   "keywords": "communicat|comunicac|kommunikation|journalism|periodism|jornalism|medios de comunicacion|mass media|publizistik",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Communication"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "counseling": {
+   "label_es": "Orientación y consejería",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3203",
+    "3202"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "counseling psychology"
+   ],
+   "wd_closure": false,
+   "keywords": "counsel|consejeri|orientacion psicolog|aconselhamento",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Counseling"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "development_studies": {
+   "label_es": "Estudios del desarrollo",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3303"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "development studies"
+   ],
+   "wd_closure": false,
+   "keywords": "development studies|desarrollo|developpement|entwicklung|desenvolvimento",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Development Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "disability_studies": {
+   "label_es": "Estudios de la discapacidad",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3306",
+    "3316"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "disability studies"
+   ],
+   "wd_closure": false,
+   "keywords": "disabilit|discapacid|deficiencia|handicap|behinderung",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Disability Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "economics": {
+   "label_es": "Economía",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "2002"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "economics"
+   ],
+   "wd_closure": false,
+   "keywords": "econom|okonom|wirtschaft|ekonom",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Economics"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "environmental_studies": {
+   "label_es": "Estudios ambientales",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "2308"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "environmental studies"
+   ],
+   "wd_closure": false,
+   "keywords": "environment|ambiental|ambiente|environnement|umwelt|ecolog|sustainab|sostenib|sustentab",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Environmental Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "food_studies": {
+   "label_es": "Estudios de la alimentación",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3316"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "food studies"
+   ],
+   "wd_closure": false,
+   "keywords": "food studies|foodways|alimentacion|gastronom|culinar|food culture",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Food Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "international_and_area_studies": {
+   "label_es": "Estudios internacionales y de área",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3320"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "international relations",
+    "area studies"
+   ],
+   "wd_closure": false,
+   "keywords": "international|internacional|internationale|area studies|estudios de area|global studies|world affairs|relaciones internacionales|geopolit",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: International and Area Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "leadership_studies": {
+   "label_es": "Estudios de liderazgo",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3202"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "leadership studies"
+   ],
+   "wd_closure": false,
+   "keywords": "leadership|liderazgo|lideranca",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Leadership Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "legal_studies": {
+   "label_es": "Estudios sociojurídicos",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3308"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "legal studies",
+    "sociology of law"
+   ],
+   "wd_closure": false,
+   "keywords": "legal studies|law and society|socio-legal|sociolegal|sociologia juridica|derecho y sociedad",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Legal Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "leisure_studies": {
+   "label_es": "Estudios del ocio y turismo",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1409"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "leisure studies",
+    "tourism studies"
+   ],
+   "wd_closure": false,
+   "keywords": "leisure|\\bocio\\b|recreation|recreacion|tourism|turism|tourisme",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Leisure Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "library_and_information_science": {
+   "label_es": "Bibliotecología y ciencias de la información",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3309"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "library and information science",
+    "archival science"
+   ],
+   "wd_closure": false,
+   "keywords": "librar|bibliotec|bibliothe|information science|ciencia de la informacion|documentac|archivist|archivolog|archival",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Library and Information Science"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "linguistics": {
+   "label_es": "Lingüística",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3310",
+    "1203"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "linguistics"
+   ],
+   "wd_closure": false,
+   "keywords": "linguist|sprachwiss|lengua\\b|lenguaje|language|langue\\b|langage|philology|dialectolog|onomast",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Linguistics"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "nonprofit_studies": {
+   "label_es": "Estudios del tercer sector",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3321"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "nonprofit studies"
+   ],
+   "wd_closure": false,
+   "keywords": "nonprofit|non-profit|third sector|tercer sector|voluntar|philanthrop|filantrop",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Nonprofit Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "organization_development": {
+   "label_es": "Desarrollo organizacional",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3202"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "organizational studies"
+   ],
+   "wd_closure": false,
+   "keywords": "organiza|organisation|organizational|organizacional",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Organization Development"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "political_science": {
+   "label_es": "Ciencia política",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3320"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "political science"
+   ],
+   "wd_closure": false,
+   "keywords": "politic|politik|ciencia politica|science politique|gobierno|government|governance|gobernanza|elector|democrac|estado\\b",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Political Science"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "psychology": {
+   "label_es": "Psicología",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3202",
+    "3203",
+    "3204",
+    "3205",
+    "3206",
+    "3207"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "psychology"
+   ],
+   "wd_closure": false,
+   "keywords": "psycholog|psicolog|psychologie|psicanal|psychoanal|psicoanal",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Psychology"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "public_affairs_public_policy_and_public_administration": {
+   "label_es": "Administración y políticas públicas",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3321"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "public administration",
+    "public policy"
+   ],
+   "wd_closure": false,
+   "keywords": "public administration|administracion publica|administracao publica|public policy|politicas publicas|public affairs|gestion publica|gestao publica|verwaltung",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Public Affairs, Public Policy and Public Administration"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "science_and_technology_studies": {
+   "label_es": "Estudios de ciencia y tecnología",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1207"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "science and technology studies",
+    "history of science"
+   ],
+   "wd_closure": false,
+   "keywords": "science and technology studies|science studies|science, technology|ciencia, tecnologia y sociedad|ciencia y tecnologia|history of science|historia de la ciencia|social studies of science|technoscien",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Science and Technology Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "social_justice": {
+   "label_es": "Justicia social",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3316",
+    "3320"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "social justice",
+    "human rights"
+   ],
+   "wd_closure": false,
+   "keywords": "social justice|justicia social|human rights|derechos humanos|direitos humanos|droits de l.homme",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Social Justice"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "social_statistics": {
+   "label_es": "Estadística social",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3317"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "demography",
+    "social statistics"
+   ],
+   "wd_closure": false,
+   "keywords": "statistic|estadistic|survey method|demograf|demograph|poblacion|population",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Social Statistics"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "social_work": {
+   "label_es": "Trabajo social",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3306"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "social work"
+   ],
+   "wd_closure": false,
+   "keywords": "social work|trabajo social|servicio social|servico social|travail social|sozialarbeit|social welfare|bienestar social",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Social Work"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "sports_studies": {
+   "label_es": "Estudios del deporte",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "1409"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "sport studies"
+   ],
+   "wd_closure": false,
+   "keywords": "\\bsport|deport|esporte|educacion fisica|physical education",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Sports Studies"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "urban_studies_and_planning": {
+   "label_es": "Estudios urbanos y planificación",
+   "dc_branch": "Social and Behavioral Sciences",
+   "dc_level": 2,
+   "openalex_subfields": [
+    "3322"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "urban studies",
+    "urban planning"
+   ],
+   "wd_closure": false,
+   "keywords": "urban|urbano|urbanis|urbanism|ciudad|cidade|\\bcity|cities|\\bville|planning|planificacion|planeamiento|regional studies",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Social and Behavioral Sciences: Urban Studies and Planning"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "education": {
+   "label_es": "Educación",
+   "dc_branch": "Education",
+   "dc_level": 1,
+   "openalex_subfields": [
+    "3304"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "education",
+    "pedagogy"
+   ],
+   "wd_closure": false,
+   "keywords": "educa|pedagog|ensenanza|ensino|teaching|didact|curricul|escolar|school|higher education",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Education"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  },
+  "law": {
+   "label_es": "Derecho",
+   "dc_branch": "Law",
+   "dc_level": 1,
+   "openalex_subfields": [
+    "3308"
+   ],
+   "wd_roots": [],
+   "wd_root_labels": [
+    "law",
+    "jurisprudence"
+   ],
+   "wd_closure": false,
+   "keywords": "\\blaw\\b|derecho|juridic|jurid|droit|\\brecht|legal|jurisprud|\\blex\\b|\\biuris|\\bius\\b|legislac|constitucion",
+   "exclude": "",
+   "review_keywords": "",
+   "dc_paths": [
+    "Law"
+   ],
+   "dc_exclude": [],
+   "generated": true
+  }
+ },
+ "openalex_union_subfields": [
+  "1202",
+  "1203",
+  "1204",
+  "1205",
+  "1207",
+  "1208",
+  "1209",
+  "1210",
+  "1211",
+  "1212",
+  "1213",
+  "1409",
+  "2002",
+  "2308",
+  "3202",
+  "3203",
+  "3204",
+  "3205",
+  "3206",
+  "3207",
+  "3302",
+  "3303",
+  "3304",
+  "3305",
+  "3306",
+  "3308",
+  "3309",
+  "3310",
+  "3312",
+  "3314",
+  "3315",
+  "3316",
+  "3317",
+  "3318",
+  "3320",
+  "3321",
+  "3322"
+ ],
+ "admission": {
+  "openalex": "type journal or book series; discipline keyword in title/alternate titles and >=1 work in the discipline subfields -> admitted; review keyword, or share in discipline subfields >= min_share with >= min_works -> scope review; latin_american_studies: keyword + share of works in the union subfields >= union_share_min -> admitted, keyword alone -> scope review.",
+  "wikidata": "periodical types only; main subject/field is a discipline root, or a subclass of a root whose label matches the discipline keywords -> admitted; other subclasses -> review file.",
+  "jstor": "title keyword match -> candidate (JSTOR has no discipline column)."
+ },
+ "generated_from": {
+  "coverage": "/mnt/user-data/uploads/cj6_work/current_taxonomy_coverage_20261013/coverage.jsonl",
+  "level2_paths": 87,
+  "profiles": 87
+ },
+ "changelog": [
+  {
+   "rev": "r5",
+   "date": "2026-11-03",
+   "change": "history += histoire|storia|storic; literature += litterat|letteratur (French/Italian forms missed by accent-folded matching); approved by Chi"
+  }
+ ]
+}
