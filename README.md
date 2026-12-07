@@ -16,14 +16,14 @@ Project: Citational Invisibility Project (CIP).
 ## Current scripts (stage 1)
 | file | role | sha256 (first 12) |
 |---|---|---|
-| `mecatebot_titulos_r4_4.py` | **current runner**: create / complete / correct, in revertible blocks; waits on maxlag; stops at once on a CAPTCHA | `98a711de5516` |
+| `mecatebot_titulos_r4_5.py` | **current runner**: create / complete / correct, in revertible blocks; retries maxlag every 60 s; stops at once on a CAPTCHA | `ef1474b17d7d` |
 | `mecatebot_armar_tanda_r1.py` | builds one run's plan list from the generator output | `f57f04a156f9` |
 | `tools/gen_journal_creations_r6.py` | **current generator**: creation and completion plans (offline); DOAJ cited by its ID (P5115) | `308e0d2f91bc` |
 | `tools/doaj_lang_qids_20261207.json` | DOAJ ISO 639-1 language codes → Wikidata QIDs (from P218) | `8be7f48e2f16` |
 
 Earlier versions are kept for the record (never edited in place): `mecatebot.py` (r1), `mecatebot_r2.py`,
 `mecatebot_r3.py` (used for the first sandbox and item edits, Nov 2026), `mecatebot_titulos.py`,
-`mecatebot_titulos_r4.py`, `mecatebot_titulos_r4_1.py`, `mecatebot_titulos_r4_2.py`, `mecatebot_titulos_r4_3.py`; generators `tools/gen_journal_creations*.py` (r1–r5);
+`mecatebot_titulos_r4.py`, `mecatebot_titulos_r4_1.py`, `mecatebot_titulos_r4_2.py`, `mecatebot_titulos_r4_3.py`, `mecatebot_titulos_r4_4.py`; generators `tools/gen_journal_creations*.py` (r1–r5);
 `tools/extract_marc023.py` (ISSN-H / ISSN-L from MARC 023 of library catalogues).
 
 ## How a run works
@@ -56,7 +56,7 @@ Earlier versions are kept for the record (never edited in place): `mecatebot.py`
 - `maxlag=5` (while Wikidata reports lag the bot waits, up to 8 h; a refused edit is logged as not written), at most 10 edits per minute before the bot flag, `assert=user` (`assert=bot` once flagged).
 
 ## Tests and control battery
-- `tests/`: offline tests with a simulated API (`python3 tests/test_mecatebot_titulos_r4_4_offline.py`: 43/43).
+- `tests/`: offline tests with a simulated API (`python3 tests/test_mecatebot_titulos_r4_5_offline.py`: 43/43).
 - `controls/2026-12-07/`: 15 control plans with real QIDs (shared ISSN, print/online split, title change, original
   script, mistyped item, generic titles, P8375, completion cases), expected results and the dry-run log: 15/15 as
   expected.
