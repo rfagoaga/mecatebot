@@ -16,14 +16,14 @@ Project: Citational Invisibility Project (CIP).
 ## Current scripts (stage 1)
 | file | role | sha256 (first 12) |
 |---|---|---|
-| `mecatebot_titulos_r4_3.py` | **current runner**: create / complete / correct, in revertible blocks; waits patiently on maxlag | `6a02e51fe3f3` |
+| `mecatebot_titulos_r4_4.py` | **current runner**: create / complete / correct, in revertible blocks; waits on maxlag; stops at once on a CAPTCHA | `98a711de5516` |
 | `mecatebot_armar_tanda_r1.py` | builds one run's plan list from the generator output | `f57f04a156f9` |
-| `tools/gen_journal_creations_r5.py` | **current generator**: creation and completion plans (offline) | `91348beba872` |
+| `tools/gen_journal_creations_r6.py` | **current generator**: creation and completion plans (offline); DOAJ cited by its ID (P5115) | `308e0d2f91bc` |
 | `tools/doaj_lang_qids_20261207.json` | DOAJ ISO 639-1 language codes → Wikidata QIDs (from P218) | `8be7f48e2f16` |
 
 Earlier versions are kept for the record (never edited in place): `mecatebot.py` (r1), `mecatebot_r2.py`,
 `mecatebot_r3.py` (used for the first sandbox and item edits, Nov 2026), `mecatebot_titulos.py`,
-`mecatebot_titulos_r4.py`, `mecatebot_titulos_r4_1.py`, `mecatebot_titulos_r4_2.py`; generators `tools/gen_journal_creations*.py` (r1–r4);
+`mecatebot_titulos_r4.py`, `mecatebot_titulos_r4_1.py`, `mecatebot_titulos_r4_2.py`, `mecatebot_titulos_r4_3.py`; generators `tools/gen_journal_creations*.py` (r1–r5);
 `tools/extract_marc023.py` (ISSN-H / ISSN-L from MARC 023 of library catalogues).
 
 ## How a run works
@@ -46,7 +46,7 @@ Earlier versions are kept for the record (never edited in place): `mecatebot.py`
 
 ## Rules (summary)
 - Every statement referenced (P248 stated in, P854 URL, P813 retrieved). Journal language (P407) from DOAJ
-  (Q1227538); an added official website (P856) needs its own language qualifier.
+  (P248 Q1227538 + DOAJ journal ID P5115); an added official website (P856) needs its own language qualifier.
 - One `mul` label, one English description; nothing is removed; others' statements are never replaced; no merges.
   Corrections of our own edits go through the same runner and only replace a statement that is still exactly as
   expected.
@@ -56,7 +56,7 @@ Earlier versions are kept for the record (never edited in place): `mecatebot.py`
 - `maxlag=5` (while Wikidata reports lag the bot waits, up to 8 h; a refused edit is logged as not written), at most 10 edits per minute before the bot flag, `assert=user` (`assert=bot` once flagged).
 
 ## Tests and control battery
-- `tests/`: offline tests with a simulated API (`python3 tests/test_mecatebot_titulos_r4_3_offline.py`: 41/41).
+- `tests/`: offline tests with a simulated API (`python3 tests/test_mecatebot_titulos_r4_4_offline.py`: 43/43).
 - `controls/2026-12-07/`: 15 control plans with real QIDs (shared ISSN, print/online split, title change, original
   script, mistyped item, generic titles, P8375, completion cases), expected results and the dry-run log: 15/15 as
   expected.
