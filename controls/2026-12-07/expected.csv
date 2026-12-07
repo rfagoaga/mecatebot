@@ -1,0 +1,16 @@
+plan_id,caso,esperado
+ctl:01-duplicado,duplicado/ISSN compartido,"review: ISSN on Q27726911,Q96724127 (2007-1132 shared by two INIFAP journals)"
+ctl:02-impreso-enlinea,impreso y en línea en dos QID,"review: ISSN on Q28841166,Q96724256 (two items, same ISSN-L)"
+ctl:03-cambio-titulo,cambio de título,review: title candidate Q5694357 (successor of Q5674351)
+ctl:04a-escritura-original,escritura original,review: title candidate Q4058369
+ctl:04b-transliterado,transliteración,GAP expected: dry_run (transliteration not found) — measures detection limit; title_secondary informs
+ctl:05-mal-tipado,ítem mal tipado,review: ISSN on Q85627336 (P31 journal + publisher Q2085381)
+ctl:06-anuario-generico,Anuario,"review: several title candidates (Q5700622, Q15751392, Q15751449…)"
+ctl:07-anuario-exacto,Anuario exacto,review: title candidate Q15751392 exact
+ctl:08-bilingue,título bilingüe,informative: each part searched (title_variants); review if any part or ISSN exists
+ctl:09-crossref-descubre,P8375 descubrimiento,review: Crossref journal ID 3415 on Q180445 (P8375 discovery)
+ctl:10-agrega-p8375,P8375 nunca se agrega,review: P8375 is discovery only (refused)
+ctl:11-limpio,control negativo,dry_run (nothing found) — control negativo
+ctl:12-p856-sin-calificador,P856 sin calificador al completar,review: official website requires its own language qualifier (P407)
+ctl:13-p856-con-calificador,P856 con calificador,dry_run: would edit Q142270644 (own ISSN hits ignored)
+ctl:14-p1476-fecha,bug 3 P1476 al completar,dry_run (r3 crashed here with KeyError)

@@ -1,0 +1,378 @@
+{
+ "doaj_snapshot": "DOAJ Public Data Dump 2026-11-03 (CC0), runs/doaj-perfil-20261202b/revistas_doaj.tsv: 92 codes",
+ "map": {
+  "AE": {
+   "label": "Avestan",
+   "qid": "Q29572"
+  },
+  "AF": {
+   "label": "Afrikaans",
+   "qid": "Q14196"
+  },
+  "AM": {
+   "label": "Amharic",
+   "qid": "Q28244"
+  },
+  "AN": {
+   "label": "Aragonese",
+   "qid": "Q8765"
+  },
+  "AR": {
+   "label": "Arabic",
+   "qid": "Q13955"
+  },
+  "AZ": {
+   "label": "Azerbaijani",
+   "qid": "Q9292"
+  },
+  "BE": {
+   "label": "Belarusian",
+   "qid": "Q9091"
+  },
+  "BG": {
+   "label": "Bulgarian",
+   "qid": "Q7918"
+  },
+  "BN": {
+   "label": "Bangla",
+   "qid": "Q9610"
+  },
+  "BS": {
+   "label": "Bosnian",
+   "qid": "Q9303"
+  },
+  "CA": {
+   "label": "Catalan",
+   "qid": "Q7026"
+  },
+  "CS": {
+   "label": "Czech",
+   "qid": "Q9056"
+  },
+  "CV": {
+   "label": "Chuvash",
+   "qid": "Q33348"
+  },
+  "DA": {
+   "label": "Danish",
+   "qid": "Q9035"
+  },
+  "DE": {
+   "label": "German",
+   "qid": "Q188"
+  },
+  "EL": {
+   "label": "Modern Greek",
+   "qid": "Q36510"
+  },
+  "EN": {
+   "label": "English",
+   "qid": "Q1860"
+  },
+  "ES": {
+   "label": "Spanish",
+   "qid": "Q1321"
+  },
+  "ET": {
+   "label": "Estonian",
+   "qid": "Q9072"
+  },
+  "EU": {
+   "label": "Basque",
+   "qid": "Q8752"
+  },
+  "FA": {
+   "label": "Persian",
+   "qid": "Q9168"
+  },
+  "FI": {
+   "label": "Finnish",
+   "qid": "Q1412"
+  },
+  "FR": {
+   "label": "French",
+   "qid": "Q150"
+  },
+  "GA": {
+   "label": "Irish",
+   "qid": "Q9142"
+  },
+  "GD": {
+   "label": "Scottish Gaelic",
+   "qid": "Q9314"
+  },
+  "GL": {
+   "label": "Galician",
+   "qid": "Q9307"
+  },
+  "GN": {
+   "label": "Guarani",
+   "qid": "Q35876"
+  },
+  "GU": {
+   "label": "Gujarati",
+   "qid": "Q5137"
+  },
+  "HA": {
+   "label": "Hausa",
+   "qid": "Q56475"
+  },
+  "HE": {
+   "label": "Hebrew",
+   "qid": "Q9288"
+  },
+  "HI": {
+   "label": "Hindi",
+   "qid": "Q1568"
+  },
+  "HR": {
+   "label": "Croatian",
+   "qid": "Q6654"
+  },
+  "HT": {
+   "label": "Haitian Creole",
+   "qid": "Q33491"
+  },
+  "HU": {
+   "label": "Hungarian",
+   "qid": "Q9067"
+  },
+  "HY": {
+   "label": "Armenian",
+   "qid": "Q8785"
+  },
+  "ID": {
+   "label": "Indonesian",
+   "qid": "Q9240"
+  },
+  "IS": {
+   "label": "Icelandic",
+   "qid": "Q294"
+  },
+  "IT": {
+   "label": "Italian",
+   "qid": "Q652"
+  },
+  "JA": {
+   "label": "Japanese",
+   "qid": "Q5287"
+  },
+  "KA": {
+   "label": "Georgian",
+   "qid": "Q8108"
+  },
+  "KK": {
+   "label": "Kazakh",
+   "qid": "Q9252"
+  },
+  "KO": {
+   "label": "Korean",
+   "qid": "Q9176"
+  },
+  "KU": {
+   "label": "Kurdish language",
+   "qid": "Q36368"
+  },
+  "KY": {
+   "label": "Kyrgyz",
+   "qid": "Q9255"
+  },
+  "LA": {
+   "label": "Latin",
+   "qid": "Q397"
+  },
+  "LT": {
+   "label": "Lithuanian",
+   "qid": "Q9083"
+  },
+  "LV": {
+   "label": "Latvian",
+   "qid": "Q9078"
+  },
+  "MI": {
+   "label": "Māori",
+   "qid": "Q36451"
+  },
+  "MK": {
+   "label": "Macedonian",
+   "qid": "Q9296"
+  },
+  "MN": {
+   "label": "Mongolian",
+   "qid": "Q9246"
+  },
+  "MS": {
+   "label": "Malay",
+   "qid": "Q9237"
+  },
+  "NB": {
+   "label": "Bokmål",
+   "qid": "Q25167"
+  },
+  "NE": {
+   "label": "Nepali",
+   "qid": "Q33823"
+  },
+  "NL": {
+   "label": "Dutch",
+   "qid": "Q7411"
+  },
+  "NN": {
+   "label": "Nynorsk",
+   "qid": "Q25164"
+  },
+  "NO": {
+   "label": "Norwegian",
+   "qid": "Q9043"
+  },
+  "OC": {
+   "label": "Occitan",
+   "qid": "Q14185"
+  },
+  "PL": {
+   "label": "Polish",
+   "qid": "Q809"
+  },
+  "PS": {
+   "label": "Pashto",
+   "qid": "Q58680"
+  },
+  "PT": {
+   "label": "Portuguese",
+   "qid": "Q5146"
+  },
+  "QU": {
+   "label": "Quechua",
+   "qid": "Q5218"
+  },
+  "RM": {
+   "label": "Romansh",
+   "qid": "Q13199"
+  },
+  "RO": {
+   "label": "Romanian",
+   "qid": "Q7913"
+  },
+  "RU": {
+   "label": "Russian",
+   "qid": "Q7737"
+  },
+  "SA": {
+   "label": "Sanskrit",
+   "qid": "Q11059"
+  },
+  "SE": {
+   "label": "Northern Sami",
+   "qid": "Q33947"
+  },
+  "SH": {
+   "label": "Serbo-Croatian",
+   "qid": "Q9301"
+  },
+  "SI": {
+   "label": "Sinhala",
+   "qid": "Q13267"
+  },
+  "SK": {
+   "label": "Slovak",
+   "qid": "Q9058"
+  },
+  "SL": {
+   "label": "Slovene",
+   "qid": "Q9063"
+  },
+  "SQ": {
+   "label": "Albanian",
+   "qid": "Q8748"
+  },
+  "SR": {
+   "label": "Serbian",
+   "qid": "Q9299"
+  },
+  "ST": {
+   "label": "Sesotho",
+   "qid": "Q34340"
+  },
+  "SV": {
+   "label": "Swedish",
+   "qid": "Q9027"
+  },
+  "SW": {
+   "label": "Swahili",
+   "qid": "Q7838"
+  },
+  "TA": {
+   "label": "Tamil",
+   "qid": "Q5885"
+  },
+  "TH": {
+   "label": "Thai",
+   "qid": "Q9217"
+  },
+  "TK": {
+   "label": "Turkmen",
+   "qid": "Q9267"
+  },
+  "TL": {
+   "label": "Tagalog",
+   "qid": "Q34057"
+  },
+  "TR": {
+   "label": "Turkish",
+   "qid": "Q256"
+  },
+  "TT": {
+   "label": "Tatar",
+   "qid": "Q25285"
+  },
+  "UG": {
+   "label": "Uyghur",
+   "qid": "Q13263"
+  },
+  "UK": {
+   "label": "Ukrainian",
+   "qid": "Q8798"
+  },
+  "UR": {
+   "label": "Urdu",
+   "qid": "Q1617"
+  },
+  "UZ": {
+   "label": "Uzbek",
+   "qid": "Q9264"
+  },
+  "VE": {
+   "label": "Venda",
+   "qid": "Q32704"
+  },
+  "VI": {
+   "label": "Vietnamese",
+   "qid": "Q9199"
+  },
+  "WA": {
+   "label": "Walloon",
+   "qid": "Q34219"
+  },
+  "XH": {
+   "label": "Xhosa",
+   "qid": "Q13218"
+  },
+  "YO": {
+   "label": "Yoruba",
+   "qid": "Q34311"
+  },
+  "ZH": {
+   "label": "Chinese",
+   "qid": "Q7850"
+  },
+  "ZU": {
+   "label": "Zulu",
+   "qid": "Q10179"
+  }
+ },
+ "review_codes": {
+  "AE": "Avestan as a living journal language is implausible: human check",
+  "SH": "Serbo-Croatian: DOAJ value needs a human check (Serbian/Croatian/Bosnian)"
+ },
+ "source": "Wikidata P218 (ISO 639-1 code), WDQS query run 2026-12-07 ~03:10 UTC from the built-in browser; each code had exactly one item"
+}

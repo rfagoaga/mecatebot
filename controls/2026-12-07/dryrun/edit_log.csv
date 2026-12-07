@@ -1,0 +1,16 @@
+utc,plan_qid,plan_sha256,action,target,journal_id,title,result,revid,reason,notes
+2026-12-07T02:38:03Z,ctl:01-duplicado,870c62d61f077be496171df8b3dc0d172d99708e70b1849250c0ea4b351937b8,create,,2448-6671,Revista Mexicana de Ciencias Forestales,review,,"ISSN on Q27726911,Q96724127 (P236/P7363/P14237)",
+2026-12-07T02:38:05Z,ctl:02-impreso-enlinea,73dadedff56f694ced31534ab89d3d7f9c59938fdea8611ee261a247ccaa5f24,create,,0185-1063,Revista médica del Hospital General de México,review,,"ISSN on Q28841166,Q96724256 (P236/P7363/P14237)",
+2026-12-07T02:38:07Z,ctl:03-cambio-titulo,8678885e7aa5ad3897b8f26d20aab55a7c567de3eb4409d356fc3e8278f6f4e2,create,,0000-1015,"Anales del Instituto de Biología, Universidad Nacional Autónoma de México. Serie botánica",review,,title review: 1 candidate(s),
+2026-12-07T02:38:08Z,ctl:04a-escritura-original,22282ee364fd97f6f268dbf1fa1ee3bb388cdac13988d517a27d54e49aefb606,create,,0000-1023,Азия и Африка сегодня,review,,title review: 1 candidate(s),
+2026-12-07T02:38:10Z,ctl:04b-transliterado,f9cbeda5cdca4a52d792e5ec55306d09227192dec43bd287bc4f08f824b555ff,create,,0000-1031,Aziya i Afrika segodnya,dry_run,,,
+2026-12-07T02:38:11Z,ctl:05-mal-tipado,e6189545832550c9290299c2a4ba3f2ed3fb6d2fa685d938a82dde02a8bc86eb,create,,2448-6132,Abanico veterinario,review,,ISSN on Q85627336 (P236/P7363/P14237),
+2026-12-07T02:38:12Z,ctl:06-anuario-generico,d3a142a64c33d5cbb979de990858cf514ecdd951f54adbcad6598fe00a8e5583,create,,0000-104X,Anuario de Estudios,review,,title review: 12 candidate(s),
+2026-12-07T02:38:14Z,ctl:07-anuario-exacto,cdbcaa0a3f4b17c3a84e08d1ba1a77f9393ab833d7f981f6d147c9b007834f6e,create,,0000-1058,Anuario de Estudios Americanos,review,,title review: 1 candidate(s),
+2026-12-07T02:38:15Z,ctl:08-bilingue,a7ec6adae694a5f30dfaec34721ad9cb2a1d8ebd1527cc9d94b4101c2fac3421,create,,3057-1545,Journal of Mental Health of Thailand - วารสารสุขภาพจิตแห่งประเทศไทย,dry_run,,,
+2026-12-07T02:38:17Z,ctl:09-crossref-descubre,502a6ef84b61d29b542363b1889db5ef34b3984b727d627ac0f8f4aaee05e905,create,,0000-1066,CIP control journal (does not exist),review,,Crossref journal ID (P8375) on Q180445 (discovery),
+2026-12-07T02:38:19Z,ctl:10-agrega-p8375,23e2a12a040f4f7e8dbd5c8c4c9b9a8d1a8fc674c7387b52c1890342f4877871,create,,0000-1074,CIP control journal two (does not exist),review,,P8375 is discovery only (CrossrefIDsBot adds it),
+2026-12-07T02:38:19Z,ctl:11-limpio,ead602c15c335622bb7bae90cba45558c08b27324c73959a3a68f7316c9695d6,create,,0000-1082,CIP control journal three (does not exist),dry_run,,,
+2026-12-07T02:38:20Z,ctl:12-p856-sin-calificador,d01d42a43498efb85038b1a47439908d46b9a41787cc08b34fba9292c250271f,complete,,1518-4765,Somanlu,review,,official website requires its own language qualifier (P407),
+2026-12-07T02:38:21Z,ctl:13-p856-con-calificador,64dd970cd54ca0ee073772b274d9165e0c78c335ea49fc7679a0955c34be5d86,complete,Q142270644,1518-4765,Somanlu,dry_run,,,add P856=https://periodicos.ufam.edu.br/index.php/somanlu
+2026-12-07T02:38:23Z,ctl:14-p1476-fecha,6ac49034dba1ed8c253e2426f934c7b2e50b5cbe030ae09d00699fedacc52f3e,complete,Q142270644,1518-4765,Somanlu,dry_run,,,"add P1476={'text': 'Somanlu', 'language': 'pt'}"
